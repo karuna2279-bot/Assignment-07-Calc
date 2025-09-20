@@ -1,0 +1,51 @@
+.container {
+display: flex;
+justify-content: center;
+align-items: center;
+margin: 10px auto;
+padding-bottom: 10px;
+width: 23%;
+height:525px; 
+background-color: rgb(140, 197, 243);
+flex-wrap: wrap;
+/* border-radius: 15px; */
+/* font-size: 100%; */
+
+}
+
+.box{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 25px;
+    /*margin-right: 10px;*/
+    border-radius: 10px;
+    margin: 3px;
+    background-color: rgb(172, 204, 245);
+    width:26%;
+    height:55px;
+    font-size: 1.2em;
+    }
+
+#box17{
+
+background-color: rgb(214, 241, 225);
+
+}
+
+
+.box1{
+
+    width: 80%;
+    margin:auto;
+    margin-top: 20px;
+    height: 75px; 
+    background-color: rgb(235, 228, 228);
+    padding-top: 10px;
+    padding-left: 5px;
+    border: 2px solid black;
+    font-size: 25px;
+    border-radius: 5px;
+
+
+}
